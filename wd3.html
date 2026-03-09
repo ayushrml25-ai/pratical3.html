@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 40px auto;
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        overflow: hidden;
+    }
+
+    .header {
+        display: flex;
+        align-items: center;
+        padding: 20px;
+        background: #f8f9fa;
+        border-bottom: 2px solid #eee;
+    }
+
+    .header img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 20px;
+        border: 4px solid #2a5298;
+    }
+
+    .header h1 {
+        margin: 0;
+        font-size: 28px;
+        color: #333;
+    }
+
+    .header p {
+        margin: 5px 0 0;
+        color: #777;
+    }
+
+    .content {
+        padding: 30px;
+    }
+
+    h2 {
+        color: #2a5298;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 5px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+    }
+
+    th, td {
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #2a5298;
+        color: white;
+    }
+
+    ul {
+        list-style: square;
+        padding-left: 20px;
+    }
+
+    .social a {
+        text-decoration: none;
+        margin-right: 15px;
+        color: #2a5298;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .social a:hover {
+        color: #ff4b2b;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #2a5298;
+        color: white;
+        border-radius: 25px;
+        text-decoration: none;
+        margin-top: 10px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #ff4b2b;
+    }
+
+    @media (max-width: 600px) {
+        .header {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .header img {
+            margin-bottom: 15px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <!-- Apni photo ka naam yaha change karo -->
+        <img src="profile.jpg" alt="Profile Photo">
+        <div>
+            <h1>Ayush Rahangdale</h1>
+            <p>B.Tech Student | Web Developer | Tech Enthusiast</p>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <h2>Contact</h2>
+        <p><strong>Email:</strong> ayush@email.com</p>
+        <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+
+        <h2>Education</h2>
+        <table>
+            <tr>
+                <th>Degree</th>
+                <th>University</th>
+                <th>Year</th>
+            </tr>
+            <tr>
+                <td>B.Tech</td>
+                <td>Nagpur University</td>
+                <td>2026</td>
+            </tr>
+        </table>
+
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Basic C++</li>
+        </ul>
+
+        <h2>Experience</h2>
+        <p>Web Development Intern (2024)</p>
+
+        <h2>Social Links</h2>
+        <div class="social">
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Instagram</a>
+        </div>
+
+        <a href="#" class="btn">Download Resume</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
